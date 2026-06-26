@@ -389,7 +389,7 @@ export default function App() {
         {/* 02 / ABOUT SECTION (Offset Asymmetry) */}
         <section className="about-section" id="about">
           <div className="container">
-            <div className="section-label">[ 01 ] // THE CLUB</div>
+
             
             <div className="about-grid">
               <div className="about-text-column scroll-reveal">
@@ -440,7 +440,7 @@ export default function App() {
         <section className="why-us-section" id="why-us">
           <div className="container">
             <div className="section-header scroll-reveal">
-              <div className="section-label">[ 02 ] // ADVANTAGES</div>
+
               <h2 className="section-title text-center">Crafted for superior results.</h2>
               <p className="section-subtitle text-center">We have eliminated the friction, clutter, and intimidation of traditional gym models to create an atmosphere where you can thrive.</p>
             </div>
@@ -493,7 +493,7 @@ export default function App() {
         <section className="services-section" id="services">
           <div className="container">
             <div className="section-header scroll-reveal">
-              <div className="section-label">[ 03 ] // SERVICES</div>
+  
               <h2 className="section-title text-center">Tailored training pathways.</h2>
               <p className="section-subtitle text-center">No matter your objective, we provide highly structured, scientific pathways designed to deliver lasting results.</p>
             </div>
@@ -578,7 +578,7 @@ export default function App() {
           
           <div className="container">
             <div className="section-header scroll-reveal">
-              <div className="section-label">[ 04 ] // MEMBERSHIPS</div>
+  
               <h2 className="section-title text-center">Invest in your health.</h2>
               <p className="section-subtitle text-center">Transparent pricing with no hidden enrollment fees. Select the plan that aligns with your long-term wellness vision.</p>
             </div>
@@ -714,7 +714,7 @@ export default function App() {
         <section className="trainers-section" id="trainers">
           <div className="container">
             <div className="section-header scroll-reveal">
-              <div className="section-label">[ 05 ] // EXPERTISE</div>
+  
               <h2 className="section-title text-center">Elite coaching faculty.</h2>
               <p className="section-subtitle text-center">Our coaches are not just fitness enthusiasts—they are certified professionals holding science-backed degrees in exercise, physical therapy, and nutrition.</p>
             </div>
@@ -775,7 +775,7 @@ export default function App() {
         <section className="transformations-section" id="transformations">
           <div className="container">
             <div className="section-header scroll-reveal">
-              <div className="section-label">[ 06 ] // RESULTS</div>
+  
               <h2 className="section-title text-center">Real stories. Real achievements.</h2>
               <p className="section-subtitle text-center">We celebrate sustainable fat loss and functional muscle gains achieved through commitment and scientifically backed training plans.</p>
             </div>
@@ -832,7 +832,7 @@ export default function App() {
         <section className="gallery-section" id="gallery">
           <div className="container">
             <div className="section-header scroll-reveal">
-              <div className="section-label">[ 07 ] // GALLERY</div>
+  
               <h2 className="section-title text-center">Our premium training space.</h2>
               <p className="section-subtitle text-center">Get a glimpse of our state-of-the-art facility, elite equipment, and bright, spacious atmosphere.</p>
             </div>
@@ -897,7 +897,7 @@ export default function App() {
           onMouseLeave={() => setIsSliderHovered(false)}
         >
           <div className="container">
-            <div className="section-label text-center">[ 08 ] // TESTIMONIALS</div>
+
             
             <div className="slider-wrapper scroll-reveal">
               {/* Giant quotation watermark */}
@@ -955,7 +955,7 @@ export default function App() {
         <section className="faq-section" id="faq">
           <div className="container">
             <div className="section-header scroll-reveal">
-              <div className="section-label">[ 09 ] // QUESTIONS</div>
+  
               <h2 className="section-title text-center">Frequently asked questions.</h2>
               <p className="section-subtitle text-center">Have queries? We believe in transparency. If your question is not listed, feel free to reach out to us directly.</p>
             </div>
@@ -1045,7 +1045,7 @@ export default function App() {
             <div className="contact-layout">
               {/* Column 1: Booking & Inquiry Form (Floating Labels) */}
               <div className="contact-form-column scroll-reveal">
-                <div className="section-label">[ 10 ] // CONNECT</div>
+    
                 <h2 className="section-title">Begin your journey today.</h2>
                 <p className="section-lead">Book your free trial session or consult with our experts about our membership plans.</p>
                 
@@ -1213,6 +1213,7 @@ export default function App() {
               <a href="#" className="logo-group">
                 <span className="logo-dot"></span>
                 <span className="logo-text">PREET</span>
+                <span className="logo-badge">FITNESS CLUB</span>
               </a>
               <p className="footer-desc">An elite, spacious physical fitness sanctuary in SP Ashram, Gwalior. Guided by science, built on community.</p>
               <div className="footer-socials">

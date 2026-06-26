@@ -118,7 +118,7 @@ body {
 }
 
 section {
-    padding: clamp(80px, 10vw, 150px) 0;
+    padding: clamp(50px, 6vw, 95px) 0;
     position: relative;
     overflow: hidden; /* Prevent absolute glows or badges from stretching the viewport */
 }
@@ -2352,8 +2352,8 @@ h1, h2, h3, h4, h5, h6 {
 
 @media (max-width: 992px) {
     section {
-        padding-top: 80px;
-        padding-bottom: 80px;
+        padding-top: 60px;
+        padding-bottom: 60px;
     }
     
     .hero-section {
